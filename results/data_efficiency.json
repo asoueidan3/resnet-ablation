@@ -1,0 +1,14 @@
+[
+  {
+    "arch": "plain",
+    "fraction": 0.1,
+    "best_acc": 10.82,
+    "n_train": 5000
+  },
+  {
+    "arch": "identity",
+    "fraction": 0.1,
+    "best_acc": 12.39,
+    "n_train": 5000
+  }
+]
